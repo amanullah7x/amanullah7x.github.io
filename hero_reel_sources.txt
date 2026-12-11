@@ -1,0 +1,15 @@
+Hero reel: 14 s muted loop, 1280x720 H.264, 5 shots of 3.2 s with 0.5 s crossfades.
+All footage is my own simulation and evaluation output (no stock footage).
+
+1. 0.0-3.2 s  Fixed-wing SAR UAV: gimbal camera view tracking a stranded vehicle during a loiter
+              (PX4 SIH fixed-wing + Isaac Sim render, SAR GCS demo recording, Nov 2026; render panel only).
+2. 2.7-5.9 s  Quadcopter in Isaac Sim + PX4 SITL: live YOLOv8s (VisDrone) detection of a car and a pedestrian
+              from the gimbal camera (Isaac PX4 UAV perception testbed, Oct 2026; detection window only).
+3. 5.4-8.6 s  Isaac Sim Replicator synthetic aerial frame with automatic labels (blue car, red pedestrian)
+              (uav-synthetic-aerial-detection, Oct 2026; still with slow zoom).
+4. 8.1-11.3 s Real VisDrone image, detector trained on real + synthetic data
+              (uav-synthetic-aerial-detection, Oct 2026; still with slow zoom).
+5. 10.8-14.0 s SAHI 640 tiles + full frame on a dense VisDrone val scene: 151 of 280 small objects found
+              (vs 68 with full-frame 640), YOLOv8n (uav-small-object-benchmark, Dec 2026; still with slow zoom).
+
+Shots 4 and 5 show VisDrone2019-DET images (AISKYEYE, CC BY-NC-SA 3.0, non-commercial).
